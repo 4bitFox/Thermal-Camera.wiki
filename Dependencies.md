@@ -1,19 +1,22 @@
 # Python modules
 ## Thermal Camera
-``RPi.GPIO
+``pip install --upgrade
+RPi.GPIO
 numpy
 matplotlib
 configparser``
 
 ### MLX90640
-``adafruit-circuitpython-mlx90640
+``pip install --upgrade
+adafruit-circuitpython-mlx90640
 adafruit-blinka``
 
 ### Lepton
-[pylepton](https://github.com/groupgets/pylepton/tree/lepton3-dev/pylepton)
+Put these files from [pylepton](https://github.com/groupgets/pylepton/tree/lepton3-dev/pylepton) into "program/modules/pylepton/"
 
 ## Thermal Camera Viewer
 only requires:
-``numpy
+``pip install --upgrade
+numpy
 matplotlib
 configparser``
